@@ -33,6 +33,12 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-## 2. Flutter 及生态依赖
+## 2. 内置离线词库数据参考致谢
+
+- 统编版小学语文课本词库结构参考：`XUJiahua/getword`
+- 人教版 PEP 小学英语词库（MIT License）：`cyforkk/pep-english-words`
+- 牛津上海版小学英语同步词表参考：`lilinji/English`
+
+## 3. Flutter 及生态依赖
 
 本应用基于 Google Flutter（BSD-3-Clause）及 pub.dev 开源生态包（Riverpod、GoRouter、Drift、Dio、FlexColorScheme、Flutter TTS、Archive、Crypto 等，均采用 MIT / BSD / Apache-2.0 许可）构建。应用内「设置 → 关于 → 查看许可」可浏览完整依赖许可清单。
